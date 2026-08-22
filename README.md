@@ -2,7 +2,6 @@
 
 <h1 align="center">Hi 👋, I'm Prince Kumar Gupta</h1>
 <h3 align="center">A passionate developer from India</h3>
-<h3>Choti Lulli - Navaljeet Sinfgh Arora</h3>
 
 ###
 
