@@ -12,7 +12,7 @@
   
 - 🌱 I’m currently learning **javascript,react.js**
 
-- 💬 Ask me about **C,C++**,**Python 
+- 💬 Ask me about **C,C++,Python** 
 
 - 📫 How to reach me **prince2006gupta@gmail.com**
 
