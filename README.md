@@ -10,9 +10,9 @@
 ###
 - 🔭 I’m currently to become  **Full Stack Developer**
   
-- 🌱 I’m currently learning **javascript,react.js**
+- 🌱 I’m currently learning **react.js,node.js**
 
-- 💬 Ask me about **C,C++,Python** 
+- 💬 Ask me about **C,C++,Python,javaScript** 
 
 - 📫 How to reach me **prince2006gupta@gmail.com**
 
