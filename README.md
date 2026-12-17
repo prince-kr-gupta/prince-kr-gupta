@@ -17,14 +17,9 @@
 - 📫 How to reach me **prince2006gupta@gmail.com**
 
 <h3 align="left">Connect with me:</h3> 
-<p align="left">
-<a href="https://www.linkedin.com/in/prince-kumar-gupta-99b69a36b/" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-</a>
-<a href="https://x.com/princeguptadev" target="blank">
-<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" alt="X" height="30" width="40" />
-</a>
-</p>
+<p align="left"> <a href="https://www.linkedin.com/in/prince-kumar-gupta-99b69a36b/" target="blank"> <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /> </a> &nbsp;&nbsp; <a href="https://x.com/princeguptadev" target="blank"> <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" alt="X" height="30" width="40" /> </a> </p>
+
+<br><br>
 
 ---
 
